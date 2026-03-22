@@ -1,4 +1,5 @@
-module github.com/Yandex-Practicum/tracker
+//module github.com/Yandex-Practicum/tracker
+module github.com/DenisKhamzin/tracker_sprint4
 
 go 1.24.1
 

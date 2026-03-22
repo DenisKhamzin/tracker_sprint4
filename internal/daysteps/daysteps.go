@@ -3,12 +3,14 @@ package daysteps
 import (
 	"errors"
 	"fmt"
+
+	//"internal/spentcalories"
 	"log"
 	"strconv"
 	"strings"
 	"time"
 
-	"github.com/DenisKhamzin/Yandex-Practicum-go1fl-4-sprint-final/internal/spentcalories"
+	"github.com/DenisKhamzin/tracker_sprint4/internal/spentcalories"
 )
 
 const (
