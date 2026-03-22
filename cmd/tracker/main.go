@@ -6,8 +6,6 @@ import (
 
 	"github.com/DenisKhamzin/tracker_sprint4/internal/daysteps"
 	"github.com/DenisKhamzin/tracker_sprint4/internal/spentcalories"
-	//"github.com/Yandex-Practicum/tracker/internal/daysteps"
-	//"github.com/Yandex-Practicum/tracker/internal/spentcalories"
 )
 
 func main() {

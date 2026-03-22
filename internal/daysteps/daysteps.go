@@ -3,8 +3,6 @@ package daysteps
 import (
 	"errors"
 	"fmt"
-
-	//"internal/spentcalories"
 	"log"
 	"strconv"
 	"strings"
